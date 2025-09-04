@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Car Mate</string>
+    <string name="captcha_code_placeholder">Код…</string>
+    <string name="check">ПРОВЕРКА</string>
+    <string name="check_by_label">Проверка по</string>
+    <string name="connection_lost">Няма връзка с мрежата</string>
+    <string name="driving_license">Шофьорска книжка</string>
+    <string name="driving_license_placeholder">Номер на шофьорска книжка…</string>
+    <string name="fine_amount">Дължима сума</string>
+    <string name="fine_check_error">
+        Няма намерени резултати по посочените критерии за проверка.
+        Уверете се, че въведените данни са коректни и опитайте отново.
+    </string>
+    <string name="fine_check_no_fines">Нямате неплатени задължения.</string>
+    <string name="fine_date">Дата на нарушението</string>
+    <string name="fine_discount">Сума за плащане</string>
+    <string name="fine_group_personal_documents">Издадени по ЗБЛД</string>
+    <string name="fine_group_traffic_police">Издадени по ЗДвП</string>
+    <string name="fine_issue_date">Дата на издаване</string>
+    <string name="fine_reason">Нарушение</string>
+    <string name="inspection_eco_group">ЕКО ГРУПА</string>
+    <string name="inspection_expired">ИЗТЕКЪЛ НА</string>
+    <string name="inspection_valid">ВАЛИДЕН ДО</string>
+    <string name="inspection_vin">НОМЕР НА РАМАТА</string>
+    <string name="insurance_company">Застраховател</string>
+    <string name="insurance_valid_from">Начало на покритие</string>
+    <string name="insurance_valid_to">Край на покритие</string>
+    <string name="invalid_captcha">Невалиден код за сигурност</string>
+    <string name="invalid_license_plate">Невалиден регистрационен номер</string>
+    <string name="license_plate">Регистрационен номер</string>
+    <string name="license_plate_placeholder">Регистрационен номер…</string>
+    <string name="menu_inspection">Преглед</string>
+    <string name="menu_inspection_description">Годишен технически преглед</string>
+    <string name="menu_insurance">Застраховка</string>
+    <string name="menu_insurance_description">Гражданска отговорност</string>
+    <string name="menu_vignette">Винетка</string>
+    <string name="menu_vignette_description">Проверка на винетка</string>
+    <string name="menu_fines">Глоби</string>
+    <string name="menu_fines_description">Проверка на задължения</string>
+    <string name="navigation_back">Назад</string>
+    <string name="navigation_settings">Настройки</string>
+    <string name="new_check">НОВА ПРОВЕРКА</string>
+    <string name="no_data">Няма данни</string>
+    <string name="ok">ОК</string>
+    <string name="personal_document">Лична карта</string>
+    <string name="personal_document_placeholder">Номер на лична карта…</string>
+    <string name="personal_identification_placeholder">ЕГН…</string>
+    <string name="vignette_vehicle_class">КЛАС НА ПРЕВОЗНОТО СРЕДСТВО</string>
+    <string name="vignette_vehicle_emissions">КЛАС НА ЕМИСИИТЕ</string>
+    <string name="vignette_missing">Превозно средство с номер %s няма активна винетка</string>
+    <string name="vignette_number">№ %s</string>
+    <string name="vignette_price">%.02f %s</string>
+    <string name="vignette_valid_from">ВАЛИДНА ОТ</string>
+    <string name="vignette_valid_to">ВАЛИДНА ДО</string>
+</resources>
